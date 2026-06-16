@@ -1,0 +1,28 @@
+10:00:25 **** Incremental Build of configuration Debug for project Cable_test_f4 ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F405xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Cable_test_f4.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\Ehsan\Desktop\1\Cable_test_f4\STM32F405RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Cable_test_f4.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Cable_test_f4.elf
+ 
+arm-none-eabi-size  Cable_test_f4.elf 
+arm-none-eabi-objdump -h -S Cable_test_f4.elf  > "Cable_test_f4.list"
+   text	   data	    bss	    dec	    hex	filename
+  50268	    520	  19952	  70740	  11454	Cable_test_f4.elf
+Finished building: default.size.stdout
+ 
+Finished building: Cable_test_f4.list
+ 
+10:00:59 **** Incremental Build of configuration Debug for project Cable_test_f4 ****
+make -j12 all 
+arm-none-eabi-size  Cable_test_f4.elf 
+   text	   data	    bss	    dec	    hex	filename
+  50268	    520	  19952	  70740	  11454	Cable_test_f4.elf
+Finished building: default.size.stdout
+ 
+10:04:12 **** Incremental Build of configuration Debug for project Cable_test_f4 ****
+make -j12 all 
+arm-none-eabi-size  Cable_test_f4.elf 
+   text	   data	    bss	    dec	    hex	filename
+  50268	    520	  19952	  70740	  11454	Cable_test_f4.elf
+Finished building: default.size.stdout
+ 

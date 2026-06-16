@@ -1,0 +1,2 @@
+../Core/Src/gpio_driver.c:15:5:gpio_driver_init	1
+../Core/Src/gpio_driver.c:25:6:gpio_driver_task_function	14

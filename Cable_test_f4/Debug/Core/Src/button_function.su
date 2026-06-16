@@ -1,0 +1,6 @@
+../Core/Src/button_function.c:10:6:main_menu_button_manager_func	16	static
+../Core/Src/button_function.c:63:6:run_test_button_manager_func	4	static
+../Core/Src/button_function.c:71:6:cable_select_button_manager_func	8	static
+../Core/Src/button_function.c:109:6:cable_define_button_manager_func	4	static
+../Core/Src/button_function.c:150:6:about_me_button_manager_func	4	static
+../Core/Src/button_function.c:172:6:HAL_GPIO_EXTI_Callback	16	static

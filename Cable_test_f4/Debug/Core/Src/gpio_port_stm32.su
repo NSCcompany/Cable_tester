@@ -1,0 +1,5 @@
+../Core/Src/gpio_port_stm32.c:3:9:pass_config	16	static
+../Core/Src/gpio_port_stm32.c:123:9:gpio_set	16	static
+../Core/Src/gpio_port_stm32.c:129:9:gpio_reset	16	static
+../Core/Src/gpio_port_stm32.c:136:9:gpio_toggle	16	static
+../Core/Src/gpio_port_stm32.c:143:9:gpio_read	16	static

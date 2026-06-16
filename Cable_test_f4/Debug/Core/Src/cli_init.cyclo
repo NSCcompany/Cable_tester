@@ -1,0 +1,2 @@
+../Core/Src/cli_init.c:11:9:cli_init	3
+../Core/Src/cli_init.c:31:6:writeChar	1
